@@ -18,7 +18,7 @@
 3. 構造 Payload：`Gifts' OR 1=1--` 並進行 URL 編碼。
 4. 送出封包，成功顯示未公開的商品，完成實驗。
 
-![Burp Suite 截圖](./images/你的截圖檔名.png)
+
 
 ## 4. 關鍵 Payload
 ```sql
