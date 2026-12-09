@@ -1,8 +1,8 @@
-# [難度] 題目名稱 (例如：[Apprentice] SQL injection vulnerability in WHERE clause)
+# 題目名稱 Path traversal
 
-* **漏洞類型**：SQL Injection
-* **難度**：Apprentice / Practitioner / Expert
-* **完成日期**：YYYY-MM-DD
+* **漏洞類型**：Server-side vulnerabilities
+* **難度**：Apprentice 
+* **完成日期**：2026-10-01
 * **題目連結**：[PortSwigger Lab Link](貼上網址)
 
 ## 1. 題目目標 (Goal)
