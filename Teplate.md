@@ -1,7 +1,6 @@
 # [貼上題目完整英文名稱]
-
+Lab()
 * **DIFFICULTY**：[Apprentice / Practitioner / Expert]
-* **TOPIC**：[漏洞大分類，例如：Path Traversal]
 * **FINISH DATE**：[YYYY-MM-DD]
 * **LINK**：[PortSwigger Lab Link]([貼上題目網址])
 
