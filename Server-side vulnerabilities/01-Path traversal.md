@@ -1,5 +1,7 @@
 # Path traversal
 
+**Lab: File path traversal, simple case**
+
 * **DIFFICULTY**：Apprentice 
 * **FINISH DATE**：2026-10-01
 * **LINK**：https://portswigger.net/web-security/learning-paths/server-side-vulnerabilities-apprentice/path-traversal-apprentice/file-path-traversal/lab-simple
